@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dtf-brief-check",
+  "version": "1.0.0",
+  "description": "Check print dimensions and quantities for garment DTF and UV DTF jobs. Separate sheet counts from individual transfers and flag missing details before handoff.",
+  "author": {
+    "name": "Transfer305",
+    "url": "https://transfer305.com/"
+  },
+  "homepage": "https://briefs.transfer305.com/"
+}
