@@ -1,6 +1,6 @@
 {
   "name": "dtf-brief-check",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Check DTF print quantities, sheet spacing and artwork scale in English or Spanish before sending a job to a printer.",
   "author": {
     "name": "Transfer305",
@@ -8,5 +8,15 @@
   },
   "homepage": "https://briefs.transfer305.com/",
   "repository": "https://github.com/transfer305/dtf-brief-check",
-  "license": "MIT-0"
+  "license": "MIT-0",
+  "displayName": "DTF Brief Check",
+  "documentationUrl": "https://github.com/transfer305/dtf-brief-check/tree/claude-v1.1.0/plugins/dtf-brief-check",
+  "privacyPolicyUrl": "https://github.com/transfer305/dtf-brief-check/blob/claude-v1.1.0/plugins/dtf-brief-check/PRIVACY.md",
+  "keywords": [
+    "dtf",
+    "print-preparation",
+    "artwork-sizing",
+    "gang-sheets",
+    "uv-dtf"
+  ]
 }
