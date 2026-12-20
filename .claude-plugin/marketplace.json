@@ -1,0 +1,16 @@
+{
+  "name": "transfer305-print-tools",
+  "owner": {
+    "name": "Transfer305"
+  },
+  "plugins": [
+    {
+      "name": "dtf-brief-check",
+      "source": "./plugins/dtf-brief-check",
+      "description": "Check DTF print quantities, sheet spacing and artwork scale in English or Spanish before sending a job to a printer."
+    }
+  ],
+  "metadata": {
+    "description": "Bilingual print preparation tools from Transfer305 for apparel decorators and decal makers."
+  }
+}
